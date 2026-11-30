@@ -38,6 +38,18 @@ Lakshmi Ishitha Kodali — extended experimental analysis.
 
 Generative AI tools (OpenAI ChatGPT) were used during this project to assist with research planning, code development, literature synthesis and report preparation. The reported results are based on computational experiments conducted using the documented dataset and methodology. The authors assume responsibility for the accuracy, interpretation and integrity of the submitted work.
 
-## Attribution and limitations
+## Dataset
 
-Dataset credited to Mart Jürisoo; see dataset documentation and report bibliography. Exact upstream snapshot and redistribution licence remain unresolved. External code attribution requires contributor confirmation. No licence is asserted for this repository pending team review.
+**Dataset:** Women's International Football Results  
+**Source:** [Mart Jürisoo — Women's International Results](https://github.com/martj42/womens-international-results)  
+**Data file:** [results.csv](https://github.com/martj42/womens-international-results/blob/master/results.csv)
+
+The project uses historical women's international football results collected and maintained by Mart Jürisoo. The source repository identifies Wikipedia, FIFA, RSSSF and individual football associations as contributing sources.
+
+The dataset provides match dates, participating teams, full-time scores, tournament names, match locations and neutral-venue indicators.
+
+Our project uses a frozen snapshot containing **11,816 matches**, covering September 1956 to October 2026. We performed preprocessing, exploratory data analysis, statistical testing and historical feature engineering to support match outcome prediction.
+
+**Reproducibility note:** The upstream repository is periodically updated. Downloading its latest version may not reproduce the exact dataset used in our experiments. The exact upstream commit has not been established.
+
+**Attribution and licensing:** Credit for the original dataset belongs to its respective contributors. Public availability does not automatically establish redistribution permission. Consult the source repository and its maintainer regarding reuse conditions.
