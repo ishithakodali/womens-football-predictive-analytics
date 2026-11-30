@@ -1,2 +1,0 @@
-original_matches,cleaned_matches,duplicates_removed,missing_records_removed,invalid_records_removed,unique_teams,unique_tournaments,first_match,last_match,mean_goals,median_goals,std_goals,home_win_percentage,away_win_percentage,draw_percentage
-11816,11816,0,0,0,241,118,1956-09-23,2026-10-13,3.7235104942450916,3.0,2.7479490106448075,52.149627623561265,33.62389979688558,14.226472579553148

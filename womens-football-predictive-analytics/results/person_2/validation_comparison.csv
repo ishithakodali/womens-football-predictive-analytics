@@ -1,4 +1,0 @@
-model,validation_accuracy,validation_macro_f1
-Dummy baseline,0.514623,0.226513
-Logistic Regression,0.608549,0.54863
-Random Forest,0.666479,0.564779
