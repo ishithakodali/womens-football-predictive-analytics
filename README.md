@@ -42,7 +42,8 @@ The draw-focused approach identifies 35 additional draws compared with the origi
 
 ## Demonstration video
 
-Pending recording and public upload. Replace this sentence with the direct public video link before submission.
+https://youtu.be/IcNCHvX35BA
+This demonstration covers dataset preprocessing, exploratory data analysis, statistical hypothesis testing, machine learning-based match outcome prediction, feature ablation, class imbalance experiments, probability calibration and sensitivity analysis.
 
 ## Contributors
 
