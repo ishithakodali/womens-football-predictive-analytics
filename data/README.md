@@ -8,4 +8,4 @@ SHA-256 of archived raw snapshot: `3a2c1cc2a2b08650d960e7b7ee72c84aeedc2d089ab51
 
 SHA-256 of archived cleaned file: `238825285d8b7e4bc7493f753aabf8a9ff5aef20521f3f1d3521fb67cf592ce6`
 
-Raw and cleaned data and match-level exports are deliberately not included in this public-repository candidate.
+Raw and cleaned datasets and match-level exports are not distributed in this repository. The original dataset can be accessed through the source links provided above.
