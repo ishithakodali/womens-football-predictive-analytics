@@ -38,7 +38,7 @@ The draw-focused approach identifies 35 additional draws compared with the origi
 - [Dataset source and provenance](data/README.md)
 - [Execution instructions](docs/EXECUTION.md) and [dependencies](requirements.txt)
 - [Results](results/) and [figures](figures/)
-- [Final report (PDF)](report/Integrated_Project_Report_Final.pdf)
+- [Final report (Download PDF)](https://github.com/ishithakodali/womens-football-predictive-analytics/raw/refs/heads/main/report/Integrated_Project_Report_Final.pdf)
 
 ## Demonstration video
 
