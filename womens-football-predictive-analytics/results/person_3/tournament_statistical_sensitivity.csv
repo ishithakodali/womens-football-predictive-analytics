@@ -1,0 +1,3 @@
+Classification,Friendly Matches,Competitive Matches,Friendly Mean Goals,Competitive Mean Goals,Friendly Median Goals,Competitive Median Goals,Mean Goal Difference,Mann-Whitney U,Raw P-value,Holm Adjusted P-value,Rank Biserial Correlation,Reject Null Hypothesis,Total Rejected Hypotheses
+Original,1328,10488,3.216867469879518,3.7876620900076277,3.0,3.0,0.5707946201281096,6270310.0,2.1957201379015885e-09,6.587160413704766e-09,-0.09961499315339162,True,3
+Alternative,1357,10459,3.1974944731024317,3.791758294291997,3.0,3.0,0.5942638211895654,6345232.5,1.384535097675412e-10,4.153605293026236e-10,-0.10585587981790567,True,3
